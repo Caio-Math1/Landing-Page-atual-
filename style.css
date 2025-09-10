@@ -1,0 +1,393 @@
+* {
+    @import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+    margin: 0;
+    box-sizing: border-box;
+    padding: 0;
+    font-family: "Montserrat", sans-serif;
+    color: black;
+}
+
+#Header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100vw;
+    height: 14vh;
+
+}
+
+#image {
+    margin-left: 1vw;
+}
+
+#buttons {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 3vw;
+    height: 14vh;
+
+}
+
+#buttons a {
+    text-decoration: none;
+    height: 14vh;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+#aperte {
+    margin-top: 1vh;
+    margin-right: 2vw;
+    color: orangered;
+}
+
+#aperte a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    background-color: orangered;
+    border-style: none;
+    width: 10vw;
+    height: 5vh;
+    text-decoration: none;
+}
+
+
+.menu-container {
+    width: 5vw;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+
+}
+
+.menu-container:hover {
+    background-color: orangered;
+    color: white;
+}
+
+.menu-container:hover a {
+    color: white !important;
+}
+
+#img {
+    height: 60vh;
+    width: 100vw;
+}
+
+#hero-img {
+    background-image: url(https://cdn.wilsonsons.com.br/wp-content/uploads/2023/04/containers-scaled.jpeg);
+    filter: brightness(0.3);
+    background-repeat: no-repeat;
+    background-size: cover;
+    z-index: -99999999;
+    height: 60vh;
+    width: 100vw;
+    position: absolute;
+}
+
+#palavra {
+    z-index: 99999999;
+    position: relative;
+    height: 60vh;
+    width: 100vw;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+#palavra h3 {
+    color: orangered;
+    font-size: 30px;
+}
+
+#palavra h1 {
+    color: white;
+    font-size: 50px;
+}
+
+#input {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#input input {
+    margin-top: 3vh;
+    width: 17vw;
+    height: 5vh;
+}
+
+#input a {
+    margin-top: 3vh;
+    background-color: orangered;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    background-color: orangered;
+    border-style: none;
+    width: 10vw;
+    height: 5vh;
+    text-decoration: none;
+}
+
+#inscription {
+ display: flex;
+  justify-content: space-between;
+  align-items: stretch; 
+  background: #f5f5f5;
+  padding: 40px 60px;
+  gap: 30px;
+  font-family: Arial, sans-serif;
+}
+
+.quote-section {
+    flex: 1;
+    margin-left: 30vh;
+}
+
+.subtitle {
+    color: #ff4a00;
+    font-size: 14px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.subtitle2 {
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+
+.loreminscricao {
+    color: #666;
+    margin-bottom: 30px;
+    line-height: 1.6;
+}
+
+#dados {
+    display: flex;
+    margin-top: 2vh;
+    margin-left: 18vh;
+    justify-content: space-evenly;
+
+
+}
+
+.numbers {
+    font-size: 28px;
+    margin-bottom: 5px;
+}
+
+span {
+    color: #ff4a00;
+    font-size: 28px;
+    font-weight: bold
+}
+
+.dadosp {
+    font-size: 14px;
+    color: #333;
+    font-weight: bold;
+    display: flex;
+    justify-content: space-between;
+
+}
+
+.quote-form {
+ background: #ff4a00;
+  padding: 30px;
+  flex: 1;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  margin-right: 30vh;
+}
+
+.quote-form form {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.quote-form input,
+.quote-form select {
+    padding: 12px;
+    border: none;
+    border-radius: 4px;
+    outline: none;
+}
+
+.quote-form button {
+    background: #111;
+    color: #fff;
+    padding: 12px;
+    border: none;
+    border-radius: 4px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.quote-form button:hover {
+    background: #333;
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+* {
+    margin: 0;
+    box-sizing: border-box;
+    padding: 0;
+    font-family: "Poppins", sans-serif;
+}
+
+#cards-title {
+    width: 100vw;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+#cards-title h3 {
+    font-size: 14px;
+    color: orangered;
+    font-weight: bolder;
+    margin-top: 3vh;
+}
+
+#latest-blog {
+    display: flex;
+    justify-content: center;
+    gap: 3vw;
+    height: 150vh;
+    margin-top: 5vh;
+
+}
+
+.container-image img {
+    width: 33vw;
+    height: 50vh;
+}
+
+.card {
+    width: 33vw;
+    height: 100vh;
+    background-color: #f2f2f4;
+}
+
+.profile-container {
+    display: flex;
+    align-items: center;
+    margin-left: 1vw;
+}
+
+.profile-container img {
+    width: 4vw;
+    height: 8vh;
+    border-radius: 50%;
+    margin-right: 1vw;
+}
+
+.contact-profile-container {
+    display: flex;
+
+}
+
+.web-design {
+    display: flex;
+    align-items: center;
+    margin-left: 2vw;
+}
+
+.web-design i {
+    margin-right: 1vw;
+}
+
+.fa-solid {
+    color: orangered;
+}
+
+.calendar {
+    background-color: orangered;
+    width: 5vw;
+    height: 10vh;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    flex-direction: column;
+    border-radius: 50%;
+    position: absolute;
+    margin-top: -5vh;
+    left: 41vw;
+}
+
+.calendar1 {
+    background-color: orangered;
+    width: 5vw;
+    height: 10vh;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    flex-direction: column;
+    border-radius: 50%;
+    position: absolute;
+    margin-top: -5vh;
+    left: 77vw;
+
+
+
+}
+
+.calendar span {
+    color: #302129;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.calendar p {
+    margin-top: -3px;
+    color: white;
+}
+
+.calendar1 span {
+    color: #302129;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.calendar1 p {
+    margin-top: -3px;
+    color: white;
+}
+
+.web-design i {
+    color: orangered;
+}
+
+.text-container h1 {
+    margin-left: 1.5vw;
+    font-size: 20px;
+    margin-top: 1vw;
+}
+
+.text-container p {
+    text-align: justify;
+    margin-left: 1.5vw;
+    font-size: 12px;
+    margin-right: 1.5vw;
+    margin-bottom: 3vh;
+}
+
+.text-container a {
+    margin-left: 1.5vw;
+    color: orangered;
+}
